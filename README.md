@@ -23,6 +23,14 @@ Inspect certificates and signed profiles.
 |---|---|
 | [`Decode_Profiles_With_Validation.sh`](Certificates-Profiles/Decode_Profiles_With_Validation.sh) | Decode a signed .mobileconfig to formatted XML, with error checks |
 | [`Extract_Certificates.sh`](Certificates-Profiles/Extract_Certificates.sh) | Split a PEM bundle into one file per certificate, named by CN |
+
+### [Network](Network)
+
+Network checks for Jamf Cloud.
+
+| File | What it does |
+|---|---|
+| [`Check_Jamf_Pro_IPs.py`](Network/Check_Jamf_Pro_IPs.py) | Reverse-lookup (PTR) a list of Jamf Cloud IP addresses |
 <!-- CONTENTS:END -->
 
 ## License
