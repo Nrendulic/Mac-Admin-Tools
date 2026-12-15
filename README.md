@@ -10,7 +10,7 @@ Helper scripts for the administrator's own workstation: inspect certificates and
 - **Keep credentials out of scripts.** Prefer Jamf Pro API Roles and Clients with only the privileges a script needs, and pass secrets as script parameters, environment variables or prompts rather than saving them in the file.
 - **Test first.** Run against a test instance or a test Mac before production. Scripts marked *Destructive* delete data.
 
-Python scripts need Python 3.9 or later; `VPP_App_Assignments_Report.py` also needs `requests`. PowerShell scripts run on Windows PowerShell 5.1 or PowerShell 7.
+Required: Python 3.9 or later; `VPP_App_Assignments_Report.py` also needs `requests`. PowerShell scripts run on Windows PowerShell 5.1 or PowerShell 7.
 
 ## Contents
 
