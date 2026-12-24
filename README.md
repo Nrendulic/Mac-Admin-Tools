@@ -6,7 +6,7 @@ Helper scripts for the administrator's own workstation: inspect certificates and
 
 ## Before you run anything
 
-- **Fill in the placeholders.** Values such as `https://yourinstance.jamfcloud.com`, `user12` or `REDACTED_PASSWORD_2` stand in for your own server, accounts and credentials.
+- **Fill in the placeholders.** Values such as `https://yourInstance.jamfcloud.com`, `yourApiUser` or `yourApiPassword` stand in for your own server, accounts and credentials.
 - **Keep credentials out of scripts.** Prefer Jamf Pro API Roles and Clients with only the privileges a script needs, and pass secrets as script parameters, environment variables or prompts rather than saving them in the file.
 - **Test first.** Run against a test instance or a test Mac before production. Scripts marked *Destructive* delete data.
 
