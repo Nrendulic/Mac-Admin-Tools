@@ -32,6 +32,14 @@ Network checks for Jamf Cloud.
 |---|---|
 | [`Check_Jamf_Pro_IPs.py`](Network/Check_Jamf_Pro_IPs.py) | Reverse-lookup (PTR) a list of Jamf Cloud IP addresses |
 | [`NSLookup_Hosts.py`](Network/NSLookup_Hosts.py) | Reverse-lookup a list of IP addresses and sort them by AWS region |
+
+### [VPP-Reporting](VPP-Reporting)
+
+Apple Apps and Books (VPP) reporting.
+
+| File | What it does |
+|---|---|
+| [`VPP_App_Assignments_Report.py`](VPP-Reporting/VPP_App_Assignments_Report.py) | Report VPP license counts and device assignments per app from a content token |
 <!-- CONTENTS:END -->
 
 ## License
