@@ -40,6 +40,14 @@ Apple Apps and Books (VPP) reporting.
 | File | What it does |
 |---|---|
 | [`VPP_App_Assignments_Report.py`](VPP-Reporting/VPP_App_Assignments_Report.py) | Report VPP license counts and device assignments per app from a content token |
+
+### [Windows-PowerShell](Windows-PowerShell)
+
+Windows server checks.
+
+| File | What it does |
+|---|---|
+| [`TLS_Report.ps1`](Windows-PowerShell/TLS_Report.ps1) | Export OS build, hotfixes, SCHANNEL protocol settings and cipher suites to CSV |
 <!-- CONTENTS:END -->
 
 ## License
