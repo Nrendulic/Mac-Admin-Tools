@@ -31,6 +31,7 @@ Network checks for Jamf Cloud.
 | File | What it does |
 |---|---|
 | [`Check_Jamf_Pro_IPs.py`](Network/Check_Jamf_Pro_IPs.py) | Reverse-lookup (PTR) a list of Jamf Cloud IP addresses |
+| [`NSLookup_Hosts.py`](Network/NSLookup_Hosts.py) | Reverse-lookup a list of IP addresses and sort them by AWS region |
 <!-- CONTENTS:END -->
 
 ## License
