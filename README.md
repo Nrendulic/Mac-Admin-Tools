@@ -24,6 +24,14 @@ Inspect certificates and signed profiles.
 | [`Decode_Profiles_With_Validation.sh`](Certificates-Profiles/Decode_Profiles_With_Validation.sh) | Decode a signed .mobileconfig to formatted XML, with error checks |
 | [`Extract_Certificates.sh`](Certificates-Profiles/Extract_Certificates.sh) | Split a PEM bundle into one file per certificate, named by CN |
 
+### [Misc](Misc)
+
+General-purpose Python.
+
+| File | What it does |
+|---|---|
+| [`Password_Hash.py`](Misc/Password_Hash.py) | Salted PBKDF2-SHA256 password hash example |
+
 ### [Network](Network)
 
 Network checks for Jamf Cloud.
